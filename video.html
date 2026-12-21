@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>现场运行演示 · 流体机械AI边缘一体机</title>
+<meta name="description" content="流体机械AI边缘一体机现场运行演示：设备运行状态看板、振动诊断界面（演示数据）。">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#080c16;color:#e6edf7;font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.65}
+  .wrap{max-width:1000px;margin:0 auto;padding:26px 18px 40px}
+  .eyebrow{color:#22d3ee;font-size:12.5px;font-weight:700;letter-spacing:.16em;margin-bottom:8px}
+  h1{font-size:clamp(22px,3.5vw,32px);font-weight:800;margin-bottom:8px}
+  p{color:#93a4c0;font-size:14.5px}
+  .player{margin-top:18px;border:1px solid #1e2c47;border-radius:14px;overflow:hidden;background:#000}
+  video{display:block;width:100%;height:auto;background:#000}
+  .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .chip{font-size:12.5px;padding:5px 11px;border-radius:99px;background:rgba(34,211,238,.1);color:#7fe3f5}
+  .note{margin-top:16px;font-size:12.5px;color:#6b7d9c}
+  a{color:#22d3ee}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">现场运行演示 · 14 秒</div>
+  <h1>设备在跑，盒子里看得见；振动不对，提前告诉你。</h1>
+  <p>现场设备运行状态 → 设备状态看板 → 振动诊断界面。数据为演示值，现场以实测基线为准；系统只做预警与建议，不下发控制指令。</p>
+  <div class="player">
+    <video controls autoplay muted loop playsinline poster="assets/site-demo-poster.jpg">
+      <source src="assets/site-demo.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="meta">
+    <span class="chip">电流 / 温度 / 振动 / 启停</span>
+    <span class="chip">ISO 20816 烈度分区</span>
+    <span class="chip">包络谱 BPFO</span>
+    <span class="chip">本地推理 · 数据不出厂</span>
+  </div>
+  <p class="note">演示数据，按盒子本地 H5 看板布局绘制。报警阈值投产前须用现场实测基线校准。 <a href="index.html#board">← 返回看板</a></p>
+</div>
+</body>
+</html>
